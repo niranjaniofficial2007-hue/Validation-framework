@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+class Validator {
+
+    // Validate non-empty text
+    public boolean validateText(String text) {
+        return text != null && !text.trim().isEmpty();
+    }
+
+    // Validate age (0-120)
+    public boolean validateAge(int age) {
+        return age >= 0 && age <= 120;
+    }
+
+    // Validate marks (0-100
